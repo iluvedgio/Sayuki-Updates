@@ -1,27 +1,73 @@
-# Sayuki · Novedades 💜
+# Sayuki · Novedades y ayuda 💜
 
-Aquí encontrarás las actualizaciones, mejoras y correcciones de Sayuki, nuestro bot de Discord.
+Actualizaciones, guías y soporte de Sayuki,
+nuestro bot para comunidades de Discord.
 
-## Enlaces
+[🌐 Web y dashboard](https://sayukibot.apps.bot-hosting.cloud)
+· [💬 Servidor de soporte](https://discord.gg/hT7K5wfvP)
+· [📢 Actualizaciones](https://github.com/iluvedgio/Sayuki-Updates/releases)
 
-- [Página y dashboard](https://sayukibot.apps.bot-hosting.cloud)
-- [Servidor de soporte](https://discord.gg/hT7K5wfvP)
-- [Actualizaciones](https://github.com/iluvedgio/Sayuki-Updates/releases)
-- [Reportar un error o sugerir una mejora](https://github.com/iluvedgio/Sayuki-Updates/issues)
+## 📖 Guías de uso
 
-## ¿Qué publicamos aquí?
+Aprende a configurar las funciones de Sayuki:
 
-- Nuevas funciones y comandos.
-- Cambios en el dashboard.
-- Correcciones y errores conocidos.
-- Avisos importantes del servicio.
+- [Primeros pasos](guias/primeros-pasos.md)
+- [Dashboard y permisos de acceso](guias/dashboard.md)
+- [Cumpleaños](guias/cumpleanos.md)
+- [Autoroles con botones o reacciones](guias/autoroles.md)
+- [Bienvenidas y embeds](guias/bienvenidas-y-embeds.md)
+- [Moderación y registros](guias/moderacion.md)
 
-## Reportes y sugerencias
+## ❓ Preguntas frecuentes
 
-Puedes abrir un Issue explicando tu propuesta o el problema.
-Si reportas un error, incluye los pasos para reproducirlo y una captura si es posible.
+¿No aparece tu servidor? ¿No funciona un autorol?
+¿Quieres saber cómo cambiar tu cumpleaños?
 
-No compartas tokens, contraseñas ni información privada.
+Consulta las [preguntas frecuentes](PREGUNTAS_FRECUENTES.md).
+
+## 🐛 Reportar un problema
+
+Abre [Issues → New issue](https://github.com/iluvedgio/Sayuki-Updates/issues/new/choose)
+y elige el formulario correspondiente:
+
+- **Error en el bot:** comandos, música, cumpleaños, autoroles y otras funciones.
+- **Error en la web o dashboard:** acceso, guardado, vistas previas y diseño móvil.
+
+Explica los pasos para repetir el problema,
+qué ocurrió y qué esperabas.
+
+Antes de crear un reporte, revisa los
+[reportes existentes](https://github.com/iluvedgio/Sayuki-Updates/issues).
+
+Los reportes son públicos.
+Oculta información privada en las capturas y nunca adjuntes
+tokens, contraseñas, cookies ni archivos de sesión.
+
+Para dudas de configuración, visita el
+[servidor de soporte](https://discord.gg/hT7K5wfvP).
+
+## 📢 Últimas novedades
+
+Publicamos los anuncios y cambios en
+[Releases](https://github.com/iluvedgio/Sayuki-Updates/releases).
+
+También puedes consultarlos desde Discord con `/urepositorio`
+o con tu prefijo seguido de `repositorio`.
+
+Por ejemplo, si el prefijo es `¿`, utiliza `¿repositorio`.
+
+## 🛠️ Configura tu servidor
+
+Desde el [dashboard](https://sayukibot.apps.bot-hosting.cloud/dashboard.html)
+puedes ajustar las funciones disponibles para tu comunidad.
+
+El propietario y los administradores pueden entrar,
+y pueden autorizar otros roles o usuarios.
+Algunas configuraciones siguen reservadas a administradores.
 
 ---
-Este repositorio contiene novedades y documentación.
+
+Este repositorio contiene novedades, guías y reportes.
+**No contiene el código fuente de Sayuki.**
+
+Gracias por ayudarnos a mejorar 💜
