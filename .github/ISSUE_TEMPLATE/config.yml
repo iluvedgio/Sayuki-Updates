@@ -1,0 +1,13 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "💬 Ayuda y soporte en Discord"
+    url: "https://discord.gg/hT7K5wfvP"
+    about: "Resuelve dudas de configuración y uso de Sayuki."
+
+  - name: "❓ Preguntas frecuentes"
+    url: "https://github.com/iluvedgio/Sayuki-Updates/blob/main/PREGUNTAS_FRECUENTES.md"
+    about: "Consulta respuestas sobre acceso, cumpleaños, roles y comandos."
+
+  - name: "📖 Guías de Sayuki"
+    url: "https://github.com/iluvedgio/Sayuki-Updates/blob/main/guias/README.md"
+    about: "Aprende a configurar las funciones paso a paso."
