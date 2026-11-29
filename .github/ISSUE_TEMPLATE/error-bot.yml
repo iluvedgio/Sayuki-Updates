@@ -1,0 +1,82 @@
+name: "Error en el bot"
+description: "Reporta un comando o función de Sayuki que no funciona correctamente."
+title: "[Bot] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por ayudarnos a mejorar Sayuki.
+        Revisa los reportes abiertos antes de crear uno nuevo.
+        Este reporte será público: no compartas tokens, contraseñas, cookies ni conversaciones privadas.
+
+  - type: dropdown
+    id: funcion
+    attributes:
+      label: "¿Qué función falla?"
+      options:
+        - "Música"
+        - "Moderación o apelaciones"
+        - "Cumpleaños"
+        - "Autoroles"
+        - "Bienvenidas o embeds"
+        - "Niveles"
+        - "Mensajes fijos o comandos personalizados"
+        - "Otra función"
+    validations:
+      required: true
+
+  - type: input
+    id: accion
+    attributes:
+      label: "Comando o acción utilizada"
+      description: "Indica si usaste slash, prefijo, botón, reacción o un mensaje normal."
+      placeholder: "Ejemplo: escribir 25/11 en el canal de cumpleaños"
+    validations:
+      required: true
+
+  - type: textarea
+    id: pasos
+    attributes:
+      label: "Pasos para repetir el problema"
+      placeholder: |
+        1. Fui a…
+        2. Utilicé…
+        3. Ocurrió…
+    validations:
+      required: true
+
+  - type: textarea
+    id: resultado
+    attributes:
+      label: "¿Qué ocurrió y qué esperabas?"
+      description: "Incluye el mensaje de error si apareció, ocultando datos privados."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frecuencia
+    attributes:
+      label: "¿Con qué frecuencia ocurre?"
+      options:
+        - "Siempre que lo intento"
+        - "A veces"
+        - "Solo ocurrió una vez"
+        - "Todavía no lo sé"
+    validations:
+      required: true
+
+  - type: input
+    id: momento
+    attributes:
+      label: "Fecha, hora y zona horaria aproximadas"
+      placeholder: "Ejemplo: 28 de noviembre, 18:00, America/Mexico_City"
+    validations:
+      required: false
+
+  - type: textarea
+    id: capturas
+    attributes:
+      label: "Capturas y detalles adicionales"
+      description: "Puedes arrastrar imágenes aquí. Recorta información privada. Si falla música, indica la canción o enlace."
+    validations:
+      required: false
