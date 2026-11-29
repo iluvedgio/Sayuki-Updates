@@ -1,0 +1,87 @@
+name: "Error en la web o dashboard"
+description: "Reporta problemas de carga, guardado, vistas previas o diseño."
+title: "[Web] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por ayudarnos a mejorar la web de Sayuki.
+        Revisa los reportes abiertos antes de crear uno nuevo.
+        Este reporte será público: oculta datos privados y no adjuntes credenciales ni archivos de sesión.
+
+  - type: dropdown
+    id: seccion
+    attributes:
+      label: "¿Dónde ocurre?"
+      options:
+        - "Página principal"
+        - "Inicio de sesión o selección de servidor"
+        - "Introducción o lista de acceso"
+        - "Ajustes del servidor o prefijo"
+        - "Moderación o apelaciones"
+        - "Cumpleaños"
+        - "Autoroles"
+        - "Bienvenidas o embeds"
+        - "Temas o diseño móvil"
+        - "Otra sección"
+    validations:
+      required: true
+
+  - type: input
+    id: dispositivo
+    attributes:
+      label: "Dispositivo y navegador"
+      placeholder: "Ejemplo: Android con Chrome; iPhone con Safari; Windows con Firefox"
+    validations:
+      required: true
+
+  - type: textarea
+    id: pasos
+    attributes:
+      label: "Pasos para repetir el problema"
+      placeholder: |
+        1. Abrí la sección…
+        2. Cambié…
+        3. Pulsé…
+    validations:
+      required: true
+
+  - type: textarea
+    id: resultado
+    attributes:
+      label: "¿Qué ocurrió y qué esperabas?"
+      description: "Incluye el mensaje de error, si apareció, y si los cambios llegaron a Discord."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: modo
+    attributes:
+      label: "¿En qué modo estabas?"
+      options:
+        - "Sesión iniciada en un servidor real"
+        - "Demostración"
+        - "Sin iniciar sesión"
+        - "No lo sé"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frecuencia
+    attributes:
+      label: "¿Con qué frecuencia ocurre?"
+      options:
+        - "Siempre que lo intento"
+        - "A veces"
+        - "Solo ocurrió una vez"
+        - "Todavía no lo sé"
+    validations:
+      required: true
+
+  - type: textarea
+    id: capturas
+    attributes:
+      label: "Capturas y detalles adicionales"
+      description: "Puedes arrastrar imágenes aquí. Oculta información privada e indica qué tema utilizabas y si estabas en horizontal o vertical."
+    validations:
+      required: false
