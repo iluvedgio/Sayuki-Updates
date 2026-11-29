@@ -68,6 +68,5 @@ Algunas configuraciones siguen reservadas a administradores.
 ---
 
 Este repositorio contiene novedades, guías y reportes.
-**No contiene el código fuente de Sayuki.**
 
-Gracias por ayudarnos a mejorar 💜
+**Gracias por ayudarnos a mejorar 💜**
